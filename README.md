@@ -37,11 +37,11 @@ npm run dev
 ```
 
 A aplicação ficará disponível em:  
-👉 **http://localhost:5173/**
+**http://localhost:5173/**
 
 ---
 
-## 🛠️ Build para produção
+## Build para produção
 
 ### Gerar build
 
